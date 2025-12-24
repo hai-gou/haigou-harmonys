@@ -1,0 +1,25 @@
+# Build outputs
+/entry/build/
+/build/
+
+# Hvigor cache
+/.hvigor/
+
+# Dependencies
+/oh_modules/
+/entry/oh_modules/
+
+# Local configuration
+local.properties
+entry/src/main/ets/config/config.ets
+
+# IDE
+/.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,54 @@
+{
+  "routerMap": [
+    {
+      "name": "index",
+      "pageSourceFile": "src/main/ets/pages/Index.ets",
+      "buildFunction": "IndexBuilder"
+    },
+    {
+      "name": "city",
+      "pageSourceFile": "src/main/ets/pages/CityPage.ets",
+      "buildFunction": "CityPageBuilder"
+    },
+    {
+      "name": "goodsInfo",
+      "pageSourceFile": "src/main/ets/pages/GoodsInfoPage.ets",
+      "buildFunction": "GoodsInfoPageBuilder"
+    },
+    {
+      "name": "login",
+      "pageSourceFile": "src/main/ets/pages/LoginPage.ets",
+      "buildFunction": "LoginPageBuilder"
+    },
+    {
+      "name": "register",
+      "pageSourceFile": "src/main/ets/pages/RegisterPage.ets",
+      "buildFunction": "RegisterPageBuilder"
+    },
+    {
+      "name": "search",
+      "pageSourceFile": "src/main/ets/pages/SearchPage.ets",
+      "buildFunction": "SearchPageBuilder"
+    },
+    {
+      "name": "setting",
+      "pageSourceFile": "src/main/ets/pages/SettingPage.ets",
+      "buildFunction": "SettingPageBuilder"
+    },
+    {
+      "name": "orderConfirm",
+      "pageSourceFile": "src/main/ets/pages/OrderConfirmPage.ets",
+      "buildFunction": "OrderConfirmPageBuilder"
+    },
+    {
+      "name": "addressList",
+      "pageSourceFile": "src/main/ets/pages/AddressListPage.ets",
+      "buildFunction": "AddressListPageBuilder"
+    },
+    {
+      "name": "addressEdit",
+      "pageSourceFile": "src/main/ets/pages/AddressEditPage.ets",
+      "buildFunction": "AddressEditPageBuilder"
+    }
+  ]
+}
